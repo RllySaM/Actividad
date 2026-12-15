@@ -43,9 +43,9 @@ def jugar_dados():
     print(Fore.MAGENTA + "\n--- Lanzar los dados ---")
 
     try:
-        cantidad = int(input(Fore.WHITE + "¿Cuántos dados queres lanzar? (Del 1 al5): "))
+        cantidad = int(input(Fore.WHITE + "¿Cuántos dados queres lanzar? (Del 1 al 5): "))
         if not 1 <= cantidad <= 5:
-            print(Fore.RED + "Oe ña cantidad de dados debe estar entre 1 y 5.")
+            print(Fore.RED + "Oe la cantidad de dados debe estar entre 1 y 5.")
             return
     except ValueError:
         print(Fore.RED + "Debes ingresar un número entero válido.")
